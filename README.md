@@ -1,6 +1,6 @@
 # Weight-3 binary codes correcting one adjacent transposition: exact values for lengths 13 and 14
 
-**whiteshade15**, December 2026
+**Cyrus White (whiteshade15)**, December 2026
 
 ## Results
 
